@@ -463,7 +463,8 @@ public class DatabaseHelper extends SQLiteOpenHelper {
     }
 
 # EXPECTED OUTPUT
-<img width="1537" height="742" alt="image" src="https://github.com/user-attachments/assets/eb289cea-c2d6-4309-ba4c-05445db1466d" />
+<img width="1917" height="1022" alt="image" src="https://github.com/user-attachments/assets/316349bf-9a3a-4aa6-8af0-8636add8345d" />
+
 
 ADDRESS BOOK APPLICATION
 Input Details:
